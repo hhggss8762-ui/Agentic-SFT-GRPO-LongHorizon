@@ -1,0 +1,278 @@
+{
+  "evaluation": {
+    "base": {
+      "unique_tasks": 10,
+      "attempts": 30,
+      "successes": 0,
+      "successes_by_round": [
+        0,
+        0,
+        0
+      ],
+      "pass_at_1": 0.0,
+      "tasks_passed_every_round": 0,
+      "errors": 0,
+      "successes_by_task_and_round": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "11": [
+          0,
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0,
+          0
+        ],
+        "16": [
+          0,
+          0,
+          0
+        ],
+        "18": [
+          0,
+          0,
+          0
+        ],
+        "21": [
+          0,
+          0,
+          0
+        ],
+        "31": [
+          0,
+          0,
+          0
+        ],
+        "32": [
+          0,
+          0,
+          0
+        ],
+        "44": [
+          0,
+          0,
+          0
+        ],
+        "48": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "sft": {
+      "unique_tasks": 10,
+      "attempts": 30,
+      "successes": 1,
+      "successes_by_round": [
+        0,
+        1,
+        0
+      ],
+      "pass_at_1": 0.03333333333333333,
+      "tasks_passed_every_round": 0,
+      "errors": 0,
+      "successes_by_task_and_round": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "11": [
+          0,
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0,
+          0
+        ],
+        "16": [
+          0,
+          0,
+          0
+        ],
+        "18": [
+          0,
+          1,
+          0
+        ],
+        "21": [
+          0,
+          0,
+          0
+        ],
+        "31": [
+          0,
+          0,
+          0
+        ],
+        "32": [
+          0,
+          0,
+          0
+        ],
+        "44": [
+          0,
+          0,
+          0
+        ],
+        "48": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "vanilla": {
+      "unique_tasks": 10,
+      "attempts": 30,
+      "successes": 4,
+      "successes_by_round": [
+        1,
+        1,
+        2
+      ],
+      "pass_at_1": 0.13333333333333333,
+      "tasks_passed_every_round": 0,
+      "errors": 0,
+      "successes_by_task_and_round": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "11": [
+          0,
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0,
+          0
+        ],
+        "16": [
+          0,
+          0,
+          0
+        ],
+        "18": [
+          1,
+          0,
+          1
+        ],
+        "21": [
+          0,
+          0,
+          1
+        ],
+        "31": [
+          0,
+          0,
+          0
+        ],
+        "32": [
+          0,
+          0,
+          0
+        ],
+        "44": [
+          0,
+          0,
+          0
+        ],
+        "48": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "prm_lite": {
+      "unique_tasks": 10,
+      "attempts": 30,
+      "successes": 2,
+      "successes_by_round": [
+        2,
+        0,
+        0
+      ],
+      "pass_at_1": 0.06666666666666667,
+      "tasks_passed_every_round": 0,
+      "errors": 0,
+      "successes_by_task_and_round": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "11": [
+          0,
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0,
+          0
+        ],
+        "16": [
+          0,
+          0,
+          0
+        ],
+        "18": [
+          1,
+          0,
+          0
+        ],
+        "21": [
+          0,
+          0,
+          0
+        ],
+        "31": [
+          0,
+          0,
+          0
+        ],
+        "32": [
+          0,
+          0,
+          0
+        ],
+        "44": [
+          0,
+          0,
+          0
+        ],
+        "48": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "grpo": {
+    "vanilla": {
+      "steps": 8,
+      "rollouts": 128,
+      "training_task_successes": 13,
+      "steps_with_nonzero_advantage": 5
+    },
+    "prm_lite": {
+      "steps": 8,
+      "rollouts": 128,
+      "training_task_successes": 14,
+      "steps_with_nonzero_advantage": 8
+    }
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.local/
+.env*
+*.log
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.tar.gz
+checkpoints/
+models/
+outputs/
